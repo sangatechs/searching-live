@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <title>Beginner's Guide to Watching Bundesliga Live from the UK</title>
+    <meta name="description" content="Supporters searching Live Football Stream UK Free may not realise how many Bundesliga games are available through official channels. Walk through which services carry German matches.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #f5f5f0; color: #1a1a1a; min-height: 100vh; }
+
+        /* ─── MEDAL LAYOUT ─── */
+        .medal-header {
+            background: linear-gradient(160deg, #1a0a00 0%, #2a1400 55%, #1a0a00 100%);
+            padding: 50px 70px 46px;
+            display: flex; align-items: center; gap: 52px;
+            border-bottom: 4px solid #ffd700;
+            position: relative; overflow: hidden;
+        }
+
+        /* Medal visual */
+        .medal-visual {
+            flex-shrink: 0; width: 130px; height: 200px;
+            display: flex; flex-direction: column; align-items: center;
+        }
+        /* Medal ribbon */
+        .medal-ribbon {
+            width: 40px; height: 70px;
+            background: repeating-linear-gradient(
+                to bottom,
+                #c62828 0px, #c62828 10px,
+                #ffd700 10px, #ffd700 20px,
+                #1565c0 20px, #1565c0 30px,
+                #ffd700 30px, #ffd700 40px,
+                #c62828 40px, #c62828 50px
+            );
+            clip-path: polygon(20% 0%, 80% 0%, 100% 20%, 50% 100%, 0% 20%);
+        }
+        /* Medal circle */
+        .medal-circle {
+            width: 100px; height: 100px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 35%, #ffd700, #c8a84b);
+            box-shadow: 0 4px 20px rgba(200,168,75,0.5), inset -3px -3px 8px rgba(0,0,0,0.2), inset 3px 3px 8px rgba(255,255,255,0.3);
+            display: flex; align-items: center; justify-content: center;
+            margin-top: -10px;
+        }
+        .medal-text { font-size: 0.7em; font-weight: 900; color: #4a2800; text-align: center; line-height: 1.3; letter-spacing: 1px; }
+
+        .mh-text { flex: 1; }
+        .mht-badge {
+            display: inline-flex; align-items: center; gap: 7px;
+            background: rgba(255,215,0,0.12); color: #ffd700;
+            font-size: 0.68em; letter-spacing: 2px; text-transform: uppercase;
+            padding: 5px 14px; border-radius: 14px; border: 1px solid rgba(255,215,0,0.3); margin-bottom: 16px;
+        }
+        h1 { font-size: 2em; color: #fff8ee; max-width: 700px; line-height: 1.2; margin-bottom: 14px; font-weight: 700; }
+        .mh-lead { font-size: 1.02em; color: #c8a882; max-width: 640px; line-height: 1.84; }
+        a { color: #ffd700; font-weight: 700; text-decoration: none; border-bottom: 1px solid #ffd700; }
+        a:hover { color: #ffec6e; }
+
+        .content-wrap { max-width: 1060px; margin: 0 auto; padding: 44px 70px 70px; }
+        .article-card { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 3px 12px rgba(0,0,0,0.08); border: 1px solid #e8d8a0; margin-bottom: 22px; }
+        .ac-header { padding: 14px 22px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #f5ead0; }
+        .ac-dark { background: #1a0a00; } .ac-light { background: #fffde7; }
+        .ach-left { display: flex; align-items: center; gap: 10px; }
+        .ach-icon { font-size: 1.1em; }
+        .ach-label-dark { font-size: 0.65em; letter-spacing: 2px; text-transform: uppercase; color: #c8a882; }
+        .ach-label-light { font-size: 0.65em; letter-spacing: 2px; text-transform: uppercase; color: #8b6820; }
+        .ach-badge-dark { font-size: 0.7em; padding: 3px 10px; border-radius: 10px; font-weight: 700; background: rgba(255,215,0,0.2); color: #ffd700; }
+        .ach-badge-light { font-size: 0.7em; padding: 3px 10px; border-radius: 10px; font-weight: 700; background: #fff3cd; color: #a07830; }
+        .ac-body { padding: 20px 22px 18px; }
+        .ac-body h2 { font-size: 1.1em; color: #1a1a1a; margin-bottom: 10px; font-weight: 700; }
+        .ac-body h3 { font-size: 0.8em; color: #8b6820; margin: 12px 0 5px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+        .ac-body p { font-size: 0.92em; line-height: 1.82; color: #333; margin-bottom: 8px; }
+        .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+        ul { list-style: none; margin: 6px 0; }
+        li { padding: 5px 0 5px 18px; position: relative; font-size: 0.9em; color: #333; border-bottom: 1px solid #f8f0e8; }
+        li:last-child { border-bottom: none; }
+        li::before { content: '🏅'; position: absolute; left: 0; font-size: 0.55em; top: 8px; }
+        footer { text-align: center; padding: 22px; color: #c8a882; font-size: 0.82em; border-top: 2px solid #1a0a00; background: #1a0a00; }
+        @media (max-width: 768px) {
+            .medal-header, .content-wrap { padding-left: 24px; padding-right: 24px; }
+            .medal-header { flex-direction: column; align-items: flex-start; }
+            h1 { font-size: 1.6em; } .two-col { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="medal-header">
+        <div class="medal-visual">
+            <div class="medal-ribbon"></div>
+            <div class="medal-circle">
+                <div class="medal-text">BUNDES<br>LIGA</div>
+            </div>
+        </div>
+        <div class="mh-text">
+            <div class="mht-badge">🏅 Bundesliga Guide · UK Beginner</div>
+            <h1>Beginner's Guide to Watching Bundesliga Live from the UK</h1>
+            <p class="mh-lead">Curious supporters searching <a href="https://fawanewslive.co.uk/">Live Football Stream UK Free</a> may not realise how many Bundesliga games are available through official channels. Walk through which services carry German matches, what free trials exist, and how to stay within legal, secure streaming options.</p>
+        </div>
+    </div>
+    <div class="content-wrap">
+        <div class="article-card">
+            <div class="ac-header ac-dark">
+                <div class="ach-left"><span class="ach-icon">🇩🇪</span><span class="ach-label-dark">Bundesliga Rights · Who Shows German Football in the UK</span></div>
+                <span class="ach-badge-dark">Rights Guide</span>
+            </div>
+            <div class="ac-body">
+                <h2>Bundesliga UK Broadcasting — A Beginner's Complete Guide</h2>
+                <div class="two-col">
+                    <div>
+                        <p>TNT Sports and the TNT Sports streaming service via Discovery+ hold the primary UK broadcasting rights for the Bundesliga. Subscribers can watch Bundesliga matches live and on demand, with coverage typically including multiple live matches per weekend from the German top flight. The Discovery+ platform provides a standalone streaming option without requiring a full cable or satellite TV subscription — ideal for UK fans who want German football access without a broader sports package.</p>
+                        <h3>How Many Bundesliga Matches Are Shown</h3>
+                        <p>TNT Sports typically shows multiple live Bundesliga matches per round, covering the biggest fixtures — Bayern Munich, Borussia Dortmund, Bayer Leverkusen — with priority, as well as mid-table and relegation battles during the season run-in. The full fixture list for each round is available in advance, allowing fans to plan which matches they want to watch and when.</p>
+                    </div>
+                    <div>
+                        <h3>Free Trials and Getting Started</h3>
+                        <p>For UK fans new to following the Bundesliga, Discovery+ offers trial periods for new subscribers that provide full access to TNT Sports content, including live Bundesliga matches, during the trial. Activating a trial ahead of a Bundesliga match week with an interesting fixture is the most cost-effective way to experience the coverage before committing to a monthly subscription.</p>
+                        <ul>
+                            <li>TNT Sports via Discovery+ — primary Bundesliga broadcaster</li>
+                            <li>Discovery+ free trial — available for new subscribers</li>
+                            <li>TNT Sports app — iOS, Android, smart TV, browser</li>
+                            <li>Bundesliga.com — official clips and highlights (some free)</li>
+                            <li>YouTube Bundesliga channel — official free highlights</li>
+                        </ul>
+                        <p>The official Bundesliga YouTube channel provides free match highlights, goal compilations, and behind-the-scenes content, making it a genuinely free legal way to follow German football for fans who don't want a subscription.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer><p>&copy; 2026 FawaNews Live UK. All rights reserved.</p></footer>
+    <script>const cl = document.createElement('link'); cl.rel = 'canonical'; cl.href = window.location.href; document.head.appendChild(cl);</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Beginner's Guide to Watching Bundesliga Live from the UK","description":"Many Bundesliga games are available through official UK channels. Learn which services carry German matches, what free trials exist, and how to stream legally.","author":{"@type":"Organization","name":"FawaNews"},"publisher":{"@type":"Organization","name":"fawanewslive.co.uk"},"datePublished":"2026-06-13"}</script>
+</body>
+</html>
